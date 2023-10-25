@@ -1,10 +1,6 @@
-(REFORMADO ACÁPITE [N. DE E. REPUBLICADO], D.O. 31 DE DICIEMBRE DE 2025)
-Artículo 109 Ter.- Otros servicios.
-(REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2025)
-Este enunciado es una confirmación del procedimiento legal y administrativo que la Dirección de Agua Potable debe seguir:
-(REFORMADO [N. DE E. ADICIONADO], D.O. 31 DE DICIEMBRE DE 2025)
-Si el notificador del Agua Potable, detecta en el servicio un uso diferente al contratado, la tarifa será modificada automáticamente a la clasificación que corresponda, según lo estipulado en el Artículo 108 Bis de la Ley. Pagando la nueva tarifa en la siguiente facturación del servicio.
 (ADICIONADO, D.O. 27 DE DICIEMBRE DE 2019)
+Artículo 109 Ter.- Otros servicios.
+Por otros servicios prestados en el Sistema de Agua Potable y drenaje, distintos al servicio de Consumo, se determinaran con base a las cuotas siguientes:
 CONTRATATO (SIC) DE TOMA ÚNICA (de 0 a 14 m)
 ConceptoUMA
 Contratación toma única doméstico12.9
