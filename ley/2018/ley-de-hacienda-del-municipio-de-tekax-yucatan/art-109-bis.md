@@ -1,6 +1,8 @@
-(ADICIONADO, D.O. 27 DE DICIEMBRE DE 2019)
+(REFORMADO ACÁPITE [N. DE E. REPUBLICADO], D.O. 31 DE DICIEMBRE DE 2025)
 Artículo 109 Bis. Sanciones
-Las sanciones que se impongan de conformidad con lo dispuesto en esta sección, deberán ser cubiertas en las oficinas de la caja recaudadora del municipio, dentro del término de quince días contados a partir de la fecha en que las resoluciones respectivas sean notificadas a los responsables. Los cuáles serán determinados según la tabla siguiente, con base a la Ley Orgánica de la Junta de Agua Potable del Estado de Yucatán.
+(REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2025)
+Las sanciones que se impongan de conformidad con lo dispuesto en esta sección, deberán ser cubiertas en las oficinas de la caja recaudadora del municipio, dentro del término de quince días contados a partir de la fecha en que las resoluciones respectivas sean notificadas a los responsables. Los cuáles serán determinados según la tabla siguiente, con base a la Ley Orgánica de la Junta de Agua Potable del Estado de Yucatán y el reglamento interno de Cuotas y Tarifas de los servicios de Agua Potable de municipio de Tekax.
+(ADICIONADO, D.O. 27 DE DICIEMBRE DE 2019)
 SANCIONES
 Tipo de multaUMA
 Multa por reconexión no autorizada – básica12

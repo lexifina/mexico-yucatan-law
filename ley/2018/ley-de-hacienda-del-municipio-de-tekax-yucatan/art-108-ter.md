@@ -1,5 +1,5 @@
-[N. DE E. VÉASE TABLA EN EL D.O. 30 DE DICIEMBRE DE 2022, PÁGINA DE LA 58 A LA 59.]
-(ADICIONADO, D.O. 30 DE DICIEMBRE DE 2022)
+[N. DE E. VÉASE TABLA EN EL D.O. 31 DE DICIEMBRE DE 2025, PÁGINAS DE LA 45 A LA 46.]
+(REFORMADO ACÁPITE [N. DE E. REPUBLICADO], D.O. 31 DE DICIEMBRE DE 2025)
 Artículo 108 Ter. Cuotas y tarifas por el consumo de agua potable.
 (ADICIONADO [N. DE E. ESTE PÁRRAFO], D.O. 30 DE DICIEMBRE DE 2022)
 Por los servicios públicos de agua potable, se pagarán derechos conforme a las siguientes cuotas y tarifas:
@@ -19,7 +19,9 @@ III. Para el caso de consumo de agua potable para granjas y establecimientos de 
 IV. Por la conexión a la toma de agua potable:
 (ADICIONADA, D.O. 30 DE DICIEMBRE DE 2022)
 V. Por la reconexión de los servicios de agua potable, con motivo de la reducción o suspensión del servicio por adeudo de las cuotas establecidas en las fracciones I y II:
-El cobro de derechos por los servicios de agua potable que proporcione el Ayuntamiento se calculará con base en las siguientes cuotas mensuales fundamentado en el reglamento interno de cuotas y tarifas del Sistema municipal de Agua Potable del municipio de Tekax:
+(REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2025)
+El cobro de derechos por los servicios de Agua Potable que proporcione el Ayuntamiento se calculará con base en las siguientes cuotas Bimestrales fundamentado en el reglamento interno de cuotas y tarifas del Sistema municipal de Agua Potable del municipio de Tekax:
+(ADICIONADA, D.O. 30 DE DICIEMBRE DE 2022)
 I. Consumo doméstico: $ 40.00
 (ADICIONADA, D.O. 30 DE DICIEMBRE DE 2022)
 II. Consumo doméstico en comisarías: $ 30.00
@@ -63,9 +65,16 @@ XIX. Regularización del servicio de agua potable diferente al doméstico (toma 
 XX. Traslado de toma doméstico: $1200.00
 (ADICIONADA, D.O. 30 DE DICIEMBRE DE 2022)
 XXI. Traslado de toma diferente al doméstico: $1300.00
+(REFORMADA [N. DE E. ADICIONADA], D.O. 31 DE DICIEMBRE DE 2025)
+XXII. Copia de documento $5.00 por cada hoja.
+(ADICIONADO, D.O. 30 DE DICIEMBRE DE 2022)
 Por los servicios públicos de agua potable, se pagarán derechos conforme a las siguientes cuotas y tarifas, así como por el reglamento municipal respectivo, por el consumo de agua potable suministrado por el órgano municipal de agua potable:
-b (sic)) Las tarifas base para el cobro de los servicios de agua potable para el uso comercial, considerando el consumo determinado de la lectura del medidor serán las siguientes:
+(REFORMADO, D.O. 31 DE DICIEMBRE DE 2025)
+b (sic)) Las tarifas base para el cobro de los servicios de agua potable para el uso doméstico, considerando el consumo determinado de la lectura del medidor serán las siguientes:
 [N. DE E. VÉASE TABLA EN EL D.O. DE 30 DE DICIEMBRE DE 2022, PÁGINA 61.]
+(REFORMADO [N. DE E. ADICIONADO], D.O. 31 DE DICIEMBRE DE 2025)
+En tanto se carezca de medidor en tomas de uso doméstico, se establecerá una cuota con base a un estudio previo efectuado por el personal autorizado por el sistema municipal de agua potable
+(ADICIONADO, D.O. 30 DE DICIEMBRE DE 2022)
 Se entienden por servicios comerciales: Aquellos predios donde se realizan actividades de compra y venta de productos, y/o se prestan servicios al público en general; y el agua se utiliza para la limpieza general de las instalaciones y para el aseo personal de los empleados.
 [N. DE E. VÉASE TABLA EN EL D.O. DE 30 DE DICIEMBRE DE 2022, PÁGINA 61.]
 (ADICIONADO, D.O. 30 DE DICIEMBRE DE 2022)
@@ -76,11 +85,17 @@ c) Las tarifas base para el cobro de los servicios de agua potable para el uso i
 Se entiende por servicios industriales: Aquellos predios donde se realicen actividades industriales y se utilice el agua para transformar la materia prima en productos terminados, para la limpieza general de las instalaciones y para el aseo personal de los empleados.
 (ADICIONADO, D.O. 30 DE DICIEMBRE DE 2022)
 En tanto se carezca de medidor en tomas de uso Industrial se establecerá una cuota con base a un estudio previo efectuado por el personal autorizado por el sistema municipal de agua potable.
-d) las tarifas base para el cobro de los servicios de agua potable para el uso de Alto Consumo, considerando el consumo determinado de la lectura del medidor serán las siguientes:
+(REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2025)
+d) Las tarifas base para el cobro de los servicios de agua potable para el uso Hotelero o de Alto Consumo, considerando el consumo determinado de la lectura del medidor serán las siguientes:
 [N. DE E. VÉASE TABLA EN EL D.O. DE 30 DE DICIEMBRE DE 2022, PÁGINA 62.]
-Se entiende por servicios hoteleros: Aquellos predios utilizados por empresas dedicadas a ofrecer alojamiento temporal que utilizan el agua para el aseo personal de sus clientes, para la limpieza general de las instalaciones, elaboración de alimentos y actividades de recreación.
-En tanto se carezca de medidor en tomas de uso hotelero se establecerá una cuota con base a un estudio previo efectuado por el personal autorizado por el sistema municipal de agua potable.
-e) Las tarifas base para el cobro de los servicios de agua potable para el uso de los servicios Públicos a la comunidad, considerando el consumo determinado de la lectura del medidor, serán las siguientes:
+(REFORMADO, D.O. 31 DE DICIEMBRE DE 2025)
+Se entiende por servicios hoteleros o de alto consumo: Aquellos predios utilizados por empresas dedicadas a ofrecer alojamiento temporal que utilizan el agua para el aseo personal de sus clientes, para la limpieza general de las instalaciones, elaboración de alimentos y actividades de recreación.
+(REFORMADO, D.O. 31 DE DICIEMBRE DE 2025)
+En tanto se carezca de medidor en tomas de uso hotelero o de alto consumo se establecerá una cuota con base a un estudio previo efectuado por el personal autorizado por el sistema municipal de agua potable.
+(REFORMADO [N. DE E. ESTE PÁRRAFO], D.O. 31 DE DICIEMBRE DE 2025)
+e) Las tarifas base para el cobro de los servicios de agua potable para el uso de los servicios Generales a la comunidad, considerando el consumo determinado de la lectura del medidor, serán las siguientes:
 [N. DE E. VÉASE TABLA EN EL D.O. DE 30 DE DICIEMBRE DE 2022, PÁGINA 63.]
+(REFORMADO [N. DE E. REPUBLICADO], D.O. 31 DE DICIEMBRE DE 2025)
 Se entienden por servicios generales: Aquellos predios utilizados por órganos, dependencias o entidades de la Federación y el Estado para fines de su función pública.
+(REFORMADO [N. DE E. REPUBLICADO], D.O. 31 DE DICIEMBRE DE 2025)
 En tanto se carezca de medidor en tomas de uso de servicios generales se establecerá una cuota con base a un estudio previo efectuado por el personal autorizado por el sistema municipal de agua potable.
