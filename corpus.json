@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/yucatan/acts",
+ "path": "mexico/yucatan/acts",
+ "acts": 104,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Yucatán",
+ "code": "MX-YUC",
+ "language": "es",
+ "coverage": "104 acts, 538 dated versions from 1917-05-03 to 2026-10-20",
+ "history": "in-force",
+ "history_from": "1917-05-03",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
